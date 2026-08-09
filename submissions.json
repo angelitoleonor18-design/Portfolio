@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "Hello from automated test",
+    "time": "2026-07-26T07:03:47.068999Z"
+  },
+  {
+    "name": "SMTP Test",
+    "email": "sender@example.test",
+    "message": "This is a test email from the portfolio.",
+    "time": "2026-07-26T07:12:15.586925Z"
+  },
+  {
+    "name": "SMTP Test 2",
+    "email": "sender2@example.test",
+    "message": "Second test: email-only mode.",
+    "time": "2026-07-26T07:13:08.689423Z"
+  },
+  {
+    "name": "SMTP Test 2",
+    "email": "sender2@example.test",
+    "message": "Second test: email-only mode.",
+    "time": "2026-07-26T07:13:08.689998Z"
+  }
+]
